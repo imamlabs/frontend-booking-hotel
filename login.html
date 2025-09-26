@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Hospitality Suite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <div class="container">
+        <div class="row min-vh-100 justify-content-center align-items-center">
+            <div class="col-lg-5 text-center">
+                <img src="data:image/png;base64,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" alt="Santika Indonesia Logo" class="login-main-logo mb-3">
+                <h1 class="login-title">Santika Indonesia</h1>
+                <h2 class="login-subtitle">HOSPITALITY FROM THE HEART</h2>
+                
+                <form action="system-dashboard.html" class="mt-5">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Username" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control" placeholder="Password" required>
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-login">Login</button>
+                    </div>
+                </form>
+
+                <div class="login-footer mt-5">
+                    <hr>
+                    <div class="d-flex justify-content-center align-items-center flex-wrap gap-4 mt-4">
+                        <img src="https://i.ibb.co/tZ56q5Q/samaya-logo.png" alt="Samaya" height="20">
+                        <img src="https://i.ibb.co/M8VzLwg/kayana-logo.png" alt="Kayana" height="20">
+                        <img src="https://i.ibb.co/yQ61hP2/anvaya-logo.png" alt="Anvaya" height="20">
+                        <img src="https://i.ibb.co/RzM8c2d/hs-premier-logo.png" alt="HS Premier" height="25">
+                        <img src="https://i.ibb.co/RzM8c2d/hs-premier-logo.png" alt="HS" height="25">
+                        <img src="https://i.ibb.co/8Y4CqR9/kampi-logo.png" alt="Kampi" height="25">
+                        <img src="https://i.ibb.co/c2gMh2R/amaris-logo.png" alt="Amaris" height="25">
+                    </div>
+                    <p class="text-muted small mt-4">&copy; 2025 Corporate IT & IS - Kompas Gramedia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
